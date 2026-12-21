@@ -1,0 +1,5 @@
+# Include SQL in GitHub language statistics
+*.sql linguist-detectable=true
+
+# Treat the source dump as generated data, not authored code
+data/*.sql linguist-generated=true
